@@ -1,0 +1,6 @@
+{
+  "name": "Gerenciador Financeiro Pessoal",
+  "description": "Gerenciador Financeiro Pessoal com temática do Instituto Federal (IF), painel interativo, e laboratório de arquitetura Java Backend para estudantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
